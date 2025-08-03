@@ -1,0 +1,10 @@
+/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/bin/Debug/netstandard2.0/TripServiceKata.deps.json
+/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/bin/Debug/netstandard2.0/TripServiceKata.dll
+/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/bin/Debug/netstandard2.0/TripServiceKata.pdb
+/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/obj/Debug/netstandard2.0/TripServiceKata.csproj.AssemblyReference.cache
+/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/obj/Debug/netstandard2.0/TripServiceKata.GeneratedMSBuildEditorConfig.editorconfig
+/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/obj/Debug/netstandard2.0/TripServiceKata.AssemblyInfoInputs.cache
+/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/obj/Debug/netstandard2.0/TripServiceKata.AssemblyInfo.cs
+/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/obj/Debug/netstandard2.0/TripServiceKata.csproj.CoreCompileInputs.cache
+/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/obj/Debug/netstandard2.0/TripServiceKata.dll
+/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/obj/Debug/netstandard2.0/TripServiceKata.pdb

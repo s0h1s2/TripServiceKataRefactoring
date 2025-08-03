@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "5JvEcr3jPZY=",
+  "success": true,
+  "projectFilePath": "/home/mrprogrammez/Desktop/c#/TripServiceKata/TripServiceKata/TripServiceKata.csproj",
+  "expectedPackageFiles": [
+    "/home/mrprogrammez/.nuget/packages/microsoft.netcore.platforms/8.0.0-preview.7.23375.6/microsoft.netcore.platforms.8.0.0-preview.7.23375.6.nupkg.sha512",
+    "/home/mrprogrammez/.nuget/packages/netstandard.library/2.0.3/netstandard.library.2.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
